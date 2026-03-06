@@ -1,0 +1,26 @@
+# Movie Recommendation System Requirements
+# Python 3.10+
+
+# Install instructions:
+# python -m venv venv
+# source venv/bin/activate      (Linux/Mac)
+# venv\Scripts\activate         (Windows)
+# pip install -r requirements.txt
+
+pandas==2.2.3
+numpy==1.26.4
+
+matplotlib==3.8.4
+seaborn==0.13.2
+
+scikit-learn==1.5.2
+scipy==1.12.0
+
+scikit-surprise==1.1.4
+
+jupyter==1.0.0
+notebook==7.2.2
+
+tqdm==4.67.1
+joblib==1.4.2
+
